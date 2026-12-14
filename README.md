@@ -36,33 +36,33 @@ All store names, product names, descriptions and prices are illustrative demo co
 
 The Stitch-generated image set is stored at:
 
-\`public/images/stitch_task_action_tracker/stitch_task_action_tracker/\`
+`public/images/stitch_task_action_tracker/stitch_task_action_tracker/`
 
 It includes the Westgate Mall mark, hero and supporting editorial images, six category photographs, ten store logo images, ten store covers and thirty product photographs.
 
-The app references these uploaded images directly. Keep the existing folder and filenames unchanged unless the paths in \`src/catalog.ts\` are updated too.
+The app references these uploaded images directly. Keep the existing folder and filenames unchanged unless the paths in `src/catalog.ts` are updated too.
 
 ## Project structure
 
-- \`src/App.tsx\`: routes, page components, search, bag and guided checkout.
-- \`src/catalog.ts\`: store, category, product and image data.
-- \`src/styles.css\`: styling and responsive layouts.
-- \`public/images/\`: uploaded Stitch-generated imagery.
-- \`public/favicon.svg\`: Westgate Mall browser icon.
+- `src/App.tsx`: routes, page components, search, bag and guided checkout.
+- `src/catalog.ts`: store, category, product and image data.
+- `src/styles.css`: styling and responsive layouts.
+- `public/images/`: uploaded Stitch-generated imagery.
+- `public/favicon.svg`: Westgate Mall browser icon.
 
 ## Local development
 
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 ## Build and deploy
 
-\`\`\`bash
+```bash
 npm run build
 npx wrangler deploy
-\`\`\`
+```
 
 Wrangler uses single-page-application routing so direct navigation to React Router pages resolves to the app shell. Keep the Workers Builds dashboard Build command empty while the Wrangler custom build command is enabled, to avoid running the build twice.
 
@@ -72,7 +72,7 @@ Wrangler uses single-page-application routing so direct navigation to React Rout
 
 Verified WhatsApp numbers have not been supplied for the ten demo stores. Checkout therefore prepares a separate order message for each store and lets the shopper copy it. It does not open a pre-addressed WhatsApp chat or claim an order was sent.
 
-Add a verified international-format WhatsApp number to the corresponding store object in \`src/catalog.ts\` before enabling click-to-chat. Do not add invented numbers.
+Add a verified international-format WhatsApp number to the corresponding store object in `src/catalog.ts` before enabling click-to-chat. Do not add invented numbers.
 
 ### Payments and fulfilment
 
